@@ -1,5 +1,7 @@
-n = int(input())
+# 백준 11729번 하노이 탑 이동 순서
+# https://www.acmicpc.net/problem/11729
 
+n = int(input())
 def hanoi(n, a, b, c):
     if n == 1:
         print(a, c)
@@ -11,7 +13,4 @@ sum = 1
 for i in range(n - 1):
     sum = sum * 2 + 1
 print(sum)
-
 hanoi(n, 1, 2, 3)
-
-# 10 - 4 하노이 탑 이동 순서
