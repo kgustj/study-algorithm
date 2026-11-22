@@ -9,6 +9,7 @@ def solution_loop(arr):
     answer = a / len(arr)
     return answer
 
+
 # 풀이 2
 def solution(arr):
-    return sum(arr)/len(arr)
+    return sum(arr) / len(arr)

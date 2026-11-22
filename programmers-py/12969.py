@@ -4,10 +4,10 @@
 # 풀이 1
 # a, b = map(int, input().strip().split(' '))
 # star = "*" * a
-# for i in range(0,b):
+# for i in range(0, b):
 #     print(star)
 
 # 풀이 2
 a, b = map(int, input().strip().split(' '))
-answer = ('*'*a + '\n')*b
+answer = ('*' * a + '\n') * b
 print(answer)
